@@ -5,6 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
+Ouyang Z, Deng Y, Li Z*. Multiply robust difference-in-differences estimators. _Statistical Papers_. 2027.
+
 Zhang T, Peng X, Liu Q*, Deng Y. Transformed difference-in-differences, with application to NSW data. _Statistica Neerlandica_. 2027.
 
 Deng Y, Zhou Y*, Wang Y, Han S. tteICE: An R package for estimating treatment effects on time-to-event data with intercurrent events in two-arm trials. _Journal of Statistical Software_. 2027.
